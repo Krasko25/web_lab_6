@@ -1,0 +1,5182 @@
+{
+  "groups": [
+    "ИВТ-1",
+    "ИВТ-2",
+    "ИВТ-3",
+    "ИВТ-4",
+    "ИВТ-5"
+  ],
+  "lessons": [
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 102,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 105,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 103,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 101,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 104,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "upper",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "lower",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 101,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 104,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 102,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 105,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "lower",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 103,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "lower",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "upper",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "lower",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 1,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 103,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 101,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 104,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 102,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "upper",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "lower",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 105,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "upper",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "lower",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "upper",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "lower",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 102,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 105,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 103,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 101,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 104,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "lower",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 101,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 104,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 102,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 105,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "upper",
+      "subject": "Основы цифровой схемотехники",
+      "teacher": "Воронов Д. И.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "lower",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 101,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Информатика",
+      "teacher": "Лебедева А. С.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 103,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "upper",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "lower",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 104,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "История России",
+      "teacher": "Сазонова Т. П.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 102,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "both",
+      "subject": "Введение в программирование",
+      "teacher": "Ильина М. С.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Линейная алгебра",
+      "teacher": "Миронова В. А.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Английский язык",
+      "teacher": "Орлова Н. В.",
+      "room": 105,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "upper",
+      "subject": "Дискретная математика",
+      "teacher": "Антонов П. Р.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 1,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "lower",
+      "subject": "Математический анализ",
+      "teacher": "Ковалёв И. О.",
+      "room": 103,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 201,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 204,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 202,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 205,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 203,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "upper",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "lower",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "upper",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "lower",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 203,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 201,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 204,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 202,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "lower",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 205,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "upper",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "lower",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "upper",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "lower",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 1,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 202,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 1,
+      "week": "both",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 205,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 203,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 201,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "upper",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "lower",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 204,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "upper",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "lower",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "upper",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "lower",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 201,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 204,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 202,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 205,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 203,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "lower",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "lower",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 203,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Компьютерная графика",
+      "teacher": "Егорова О. А.",
+      "room": 201,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 204,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 202,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "upper",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "lower",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 203,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 205,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Физика",
+      "teacher": "Павлов А. М.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 201,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "both",
+      "subject": "Инженерная графика",
+      "teacher": "Тихонова О. А.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Алгоритмы и структуры данных",
+      "teacher": "Демидова Л. Н.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 204,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "both",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "upper",
+      "subject": "Объектно-ориентированное программирование",
+      "teacher": "Васильев К. Ю.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "lower",
+      "subject": "Теория вероятностей",
+      "teacher": "Фролов С. Е.",
+      "room": 202,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "upper",
+      "subject": "Архитектура компьютеров",
+      "teacher": "Зорин В. Д.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 2,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "lower",
+      "subject": "Основы баз данных",
+      "teacher": "Смирнова Е. Р.",
+      "room": 205,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Вычислительные методы",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Вычислительная математика",
+      "kind": "Лекция",
+      "teacher": "Толстых В. К.",
+      "room": 416,
+      "groups": [
+        "ИВТ-1",
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Численные методы",
+      "kind": "Лекция",
+      "teacher": "Толстых В. К.",
+      "room": 416,
+      "groups": [
+        "ИВТ-3",
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Вычислительные методы",
+      "kind": "Лекция",
+      "teacher": "Толстых В. К.",
+      "room": 416,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лекция",
+      "teacher": "Бондаренко В. И.",
+      "room": 416
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лекция",
+      "teacher": "Котенко В. Н.",
+      "room": 416
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лекция",
+      "teacher": "Котенко В. Н.",
+      "room": 416
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Программирование робототехнических систем",
+      "kind": "Лекция",
+      "teacher": "Ломонос Г. Т.",
+      "room": 416,
+      "groups": [
+        "ИВТ-1",
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Администрирование операционных систем",
+      "kind": "Лекция",
+      "teacher": "Кожемякин Ю. А.",
+      "room": 417,
+      "groups": [
+        "ИВТ-3",
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Программные средства обработки графической информации",
+      "kind": "Лекция",
+      "teacher": "Бондаренко В. В.",
+      "room": 301,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко В. Н.",
+      "room": 419,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко Ю. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко Ю. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко В. Н.",
+      "room": 419,
+      "groups": [
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 2,
+      "week": "upper",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 421,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 417,
+      "groups": [
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко В. Н.",
+      "room": 419,
+      "groups": [
+        "ИВТ-3"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 421,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко Ю. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 416,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко Ю. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-3"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко В. Н.",
+      "room": 419,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 5,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-3"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 5,
+      "week": "both",
+      "subject": "Программирование на языках низкого уровня",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко Ю. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 2,
+      "period": 5,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Лабораторная работа",
+      "teacher": "Котенко В. Н.",
+      "room": 419,
+      "groups": [
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 1,
+      "week": "both",
+      "subject": "Прикладная физическая культура",
+      "kind": null,
+      "teacher": null,
+      "room": null
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 415,
+      "groups": [
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Экология",
+      "kind": "Практическое занятие",
+      "teacher": "Собко А. Ю.",
+      "room": 264,
+      "groups": [
+        "ИВТ-3",
+        "ИВТ-4",
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Экология",
+      "kind": "Практическое занятие",
+      "teacher": "Собко А. Ю.",
+      "room": 264,
+      "groups": [
+        "ИВТ-1",
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-3"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 415,
+      "groups": [
+        "ИВТ-5"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. В.",
+      "room": 402,
+      "groups": [
+        "ИВТ-2"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 415,
+      "groups": [
+        "ИВТ-3"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-4"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 1,
+      "week": "lower",
+      "subject": "Вычислительная математика",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 1,
+      "week": "upper",
+      "subject": "Вычислительная математика",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 415,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 2,
+      "week": "lower",
+      "subject": "Вычислительная математика",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 2,
+      "week": "upper",
+      "subject": "Вычислительная математика",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 415,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 2,
+      "week": "upper",
+      "subject": "Программирование робототехнических систем",
+      "kind": "Лабораторная работа",
+      "teacher": "Ломонос Г. Т.",
+      "room": 409,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Психология",
+      "kind": "Практическое занятие",
+      "teacher": "Загнитко Ю. П.",
+      "room": 421,
+      "groups": [
+        "ИВТ-1",
+        "ИВТ-2",
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Администрирование операционных систем",
+      "kind": "Лабораторная работа",
+      "teacher": "Кожемякин Ю. А.",
+      "room": 417,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Численные методы",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 402,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Программирование робототехнических систем",
+      "kind": "Лабораторная работа",
+      "teacher": "Ломонос Г. Т.",
+      "room": 409,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "Численные методы",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 402,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Психология",
+      "kind": "Практическое занятие",
+      "teacher": "Загнитко Ю. П.",
+      "room": 421,
+      "groups": [
+        "ИВТ-4",
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 4,
+      "week": "lower",
+      "subject": "Администрирование операционных систем",
+      "kind": "Лабораторная работа",
+      "teacher": "Кожемякин Ю. А.",
+      "room": 417,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Программные средства обработки графической информации",
+      "kind": "Лабораторная работа",
+      "teacher": "Бондаренко В. В.",
+      "room": 413,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "Вычислительные методы",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 402,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 5,
+      "week": "both",
+      "subject": "Базы данных",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 5,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 4,
+      "period": 6,
+      "week": "lower",
+      "subject": "Вычислительные методы",
+      "kind": "Лабораторная работа",
+      "teacher": "Бодряга В. Е.",
+      "room": 409,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Операционные системы",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Web-программирование",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 2,
+      "week": "upper",
+      "subject": "Психология",
+      "kind": "Лекция",
+      "teacher": "Загнитко Ю. П.",
+      "room": 322
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 2,
+      "week": "lower",
+      "subject": "Экология",
+      "kind": "Лекция",
+      "teacher": "Собко А. Ю.",
+      "room": 264
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Сети и телекоммуникации",
+      "kind": "Лекция",
+      "teacher": "Ломонос Г. Т.",
+      "room": 301
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Web-программирование",
+      "kind": "Лекция",
+      "teacher": "Гукай А. Е.",
+      "room": 416
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Web-программирование",
+      "kind": "Лекция",
+      "teacher": "Гукай А. Е.",
+      "room": 416,
+      "groups": [
+        "ИВТ-1"
+      ]
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 5,
+      "week": "both",
+      "subject": "Вычислительная математика",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 5,
+      "week": "both",
+      "subject": "Численные методы",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "example": true
+    },
+    {
+      "course": 3,
+      "day": 5,
+      "period": 5,
+      "week": "both",
+      "subject": "Обработка графической информации",
+      "kind": "Практическое занятие",
+      "teacher": null,
+      "room": null,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 402,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 1,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 405,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 403,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 2,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 401,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 404,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "upper",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 1,
+      "period": 3,
+      "week": "lower",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "upper",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "lower",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 4,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "upper",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 1,
+      "period": 5,
+      "week": "lower",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 401,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 1,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 404,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 402,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 2,
+      "week": "both",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 405,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "lower",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 403,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "upper",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "lower",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 3,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "both",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "upper",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 2,
+      "period": 4,
+      "week": "lower",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "upper",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 2,
+      "period": 5,
+      "week": "lower",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 1,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 403,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 401,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 2,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 404,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 402,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "upper",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "lower",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 3,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 405,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "upper",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "lower",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "upper",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "lower",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 4,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "upper",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 3,
+      "period": 5,
+      "week": "lower",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 402,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 1,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 405,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 403,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 2,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 401,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 404,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "upper",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 4,
+      "period": 3,
+      "week": "lower",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "upper",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "lower",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 4,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "upper",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 4,
+      "period": 5,
+      "week": "lower",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 401,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 1,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 404,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 402,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 2,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 405,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "upper",
+      "subject": "Управление ИТ-проектами",
+      "teacher": "Волков М. С.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-1"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "lower",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 401,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Разработка мобильных приложений",
+      "teacher": "Жукова Е. И.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 403,
+      "kind": "Лекция",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "upper",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-4"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "lower",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 404,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 3,
+      "week": "both",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Анализ данных",
+      "teacher": "Кузнецов Б. Н.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-2"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 402,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "both",
+      "subject": "Проектирование программных систем",
+      "teacher": "Новикова К. Р.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "upper",
+      "subject": "Машинное обучение",
+      "teacher": "Сергеева А. Д.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-5"
+      ],
+      "day": 5,
+      "period": 4,
+      "week": "lower",
+      "subject": "Тестирование программного обеспечения",
+      "teacher": "Николаева О. Е.",
+      "room": 405,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "upper",
+      "subject": "Информационная безопасность",
+      "teacher": "Крылов Р. Г.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    },
+    {
+      "course": 4,
+      "groups": [
+        "ИВТ-3"
+      ],
+      "day": 5,
+      "period": 5,
+      "week": "lower",
+      "subject": "Распределённые вычисления",
+      "teacher": "Мельников В. П.",
+      "room": 403,
+      "kind": "Практическое занятие",
+      "example": true
+    }
+  ]
+}
